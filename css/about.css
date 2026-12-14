@@ -480,71 +480,63 @@ a {
     height: 280px;
   }
   .site-footer {
-    padding: 30px 16px 20px;
+    width: 100%;
+    min-height: auto;
+    padding: 30px 18px 20px;
   }
   .site-footer .footer-top {
+    min-height: auto;
+    display: flex;
     flex-direction: column;
-    gap: 24px;
-    align-items: flex-start;
+    gap: 28px;
   }
   .site-footer .footer-col-left {
     width: 100%;
-    justify-content: space-between;
-    align-items: center;
-  }
-  .site-footer .footer-col-left h2 {
-    font-size: 22px;
-    margin: 0;
-  }
-  .site-footer .footer-col-left .square-icon {
-    width: 14px;
-    height: 14px;
-    margin-top: 0;
   }
   .site-footer .footer-col-center {
     width: 100%;
-    flex-direction: column;
-    justify-content: flex-start;
     text-align: left;
-    gap: 20px;
+    gap: 25px;
   }
   .site-footer .footer-col-center .contact-info p {
-    font-size: 14px;
-    margin: 0 0 4px;
+    font-size: 13px;
     line-height: 1.6;
   }
   .site-footer .footer-col-center .legal-links {
-    gap: 10px;
-    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 0;
+    padding-bottom: 0;
   }
   .site-footer .footer-col-center .legal-links a {
-    font-size: 14px;
+    font-size: 13px;
   }
   .site-footer .footer-col-right {
     width: 100%;
     text-align: left;
   }
-  .site-footer .footer-col-right .social-links {
-    flex-direction: column;
-    gap: 10px;
-  }
   .site-footer .footer-col-right .social-links a {
-    font-size: 14px;
+    font-size: 13px;
   }
   .site-footer .footer-bottom {
+    display: flex;
     flex-direction: column;
     align-items: flex-start;
-    margin-top: 24px;
-    gap: 12px;
+    gap: 15px;
+    margin-top: 35px;
   }
   .site-footer .footer-bottom .brand-title {
-    display: none;
+    font-size: 42px;
+    line-height: 1;
+    letter-spacing: -2px;
   }
   .site-footer .footer-bottom .copyright {
-    font-size: 12px;
-    margin: 0;
+    font-size: 11px;
     text-align: left;
     white-space: normal;
+    line-height: 1.5;
+    margin: 0;
   }
 }
 @media (min-width: 769px) and (max-width: 1200px) {
@@ -650,46 +642,62 @@ a {
   }
   .site-footer {
     width: 100%;
-    min-height: 450px;
-    padding: 40px 30px 20px;
+    min-height: auto;
+    padding: 50px 45px 30px;
   }
   .site-footer .footer-top {
-    width: 100%;
-    min-height: 250px;
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
   }
   .site-footer .footer-col-left {
-    width: 25%;
+    width: 100%;
   }
   .site-footer .footer-col-center {
-    width: 40%;
+    width: 100%;
+    text-align: left;
+    gap: 35px;
   }
   .site-footer .footer-col-center .contact-info p {
-    font-size: 14px;
+    font-size: 18px;
+    line-height: 1.6;
+  }
+  .site-footer .footer-col-center .legal-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 0;
+    padding-bottom: 0;
   }
   .site-footer .footer-col-center .legal-links a {
-    font-size: 14px;
+    font-size: 18px;
   }
   .site-footer .footer-col-right {
-    width: 25%;
+    width: 100%;
+    text-align: left;
   }
   .site-footer .footer-col-right .social-links a {
-    font-size: 14px;
+    font-size: 18px;
   }
   .site-footer .footer-bottom {
     display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    margin-top: 10px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+    margin-top: 50px;
   }
   .site-footer .footer-bottom .brand-title {
-    font-size: 85px;
+    font-size: 65px;
+    line-height: 1;
     letter-spacing: -3px;
-    line-height: 0.8;
   }
   .site-footer .footer-bottom .copyright {
-    font-size: 11px;
+    font-size: 15px;
+    text-align: left;
     white-space: normal;
-    margin-bottom: 14px;
+    line-height: 1.5;
+    margin: 0;
   }
 }
 @keyframes slideDown {

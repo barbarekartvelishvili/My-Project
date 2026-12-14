@@ -361,7 +361,6 @@ body {
     }
 }
 
-
 @media (max-width: 768px) {
 
     .header {
@@ -389,7 +388,6 @@ body {
             }
         }
     }
-
 
     .villa-page {
         padding: 30px 15px;
@@ -435,14 +433,15 @@ body {
     }
 
     .site-footer {
-        padding: 35px 20px 20px;
+        width: 100%;
         min-height: auto;
+        padding: 30px 18px 20px;
 
         .footer-top {
             min-height: auto;
+            display: flex;
             flex-direction: column;
-            gap: 40px;
-            align-items: flex-start;
+            gap: 28px;
         }
 
         .footer-col-left {
@@ -452,21 +451,24 @@ body {
         .footer-col-center {
             width: 100%;
             text-align: left;
-            gap: 35px;
+            gap: 25px;
 
             .contact-info {
                 p {
-                    font-size: 14px;
-                    line-height: 1.7;
+                    font-size: 13px;
+                    line-height: 1.6;
                 }
             }
 
             .legal-links {
+                display: flex;
+                flex-direction: column;
+                gap: 8px;
                 margin-top: 0;
                 padding-bottom: 0;
 
                 a {
-                    font-size: 14px;
+                    font-size: 13px;
                 }
             }
         }
@@ -475,35 +477,36 @@ body {
             width: 100%;
             text-align: left;
 
-            .social-links a {
-                font-size: 14px;
+            .social-links {
+                a {
+                    font-size: 13px;
+                }
             }
         }
 
         .footer-bottom {
+            display: flex;
             flex-direction: column;
             align-items: flex-start;
-            gap: 25px;
-            margin-top: 50px;
+            gap: 15px;
+            margin-top: 35px;
 
             .brand-title {
-                font-size: 48px;
-                letter-spacing: -2px;
+                font-size: 42px;
                 line-height: 1;
+                letter-spacing: -2px;
             }
 
             .copyright {
                 font-size: 11px;
-                white-space: normal;
                 text-align: left;
-                line-height: 1.6;
+                white-space: normal;
+                line-height: 1.5;
                 margin: 0;
             }
         }
     }
 }
-
-
 
 @media (min-width: 769px) and (max-width: 1200px) {
 
@@ -560,6 +563,81 @@ body {
 
             img:last-child {
                 height: 620px;
+            }
+        }
+    }
+
+    .site-footer {
+        width: 100%;
+        min-height: auto;
+        padding: 50px 45px 30px;
+
+        .footer-top {
+            min-height: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .footer-col-left {
+            width: 100%;
+        }
+
+        .footer-col-center {
+            width: 100%;
+            text-align: left;
+            gap: 35px;
+
+            .contact-info {
+                p {
+                    font-size: 18px;
+                    line-height: 1.6;
+                }
+            }
+
+            .legal-links {
+                display: flex;
+                flex-direction: column;
+                gap: 12px;
+                margin-top: 0;
+                padding-bottom: 0;
+
+                a {
+                    font-size: 18px;
+                }
+            }
+        }
+
+        .footer-col-right {
+            width: 100%;
+            text-align: left;
+
+            .social-links {
+                a {
+                    font-size: 18px;
+                }
+            }
+        }
+
+        .footer-bottom {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 22px;
+            margin-top: 50px;
+
+            .brand-title {
+                font-size: 65px;
+                line-height: 1;
+                letter-spacing: -3px;
+            }
+
+            .copyright {
+                font-size: 15px;
+                text-align: left;
+                white-space: normal;
+                line-height: 1.5;
+                margin: 0;
             }
         }
     }
